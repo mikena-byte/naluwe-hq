@@ -1,0 +1,20 @@
+{
+  "name": "NALUWE HQ — Academic Command Centre",
+  "short_name": "NALUWE HQ",
+  "description": "Your complete academic dashboard — timetable, notes, grades, AI study tools, and more.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f0e0c",
+  "theme_color": "#D4A843",
+  "orientation": "any",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ],
+  "categories": ["education", "productivity"],
+  "screenshots": [],
+  "shortcuts": [
+    { "name": "Dashboard", "url": "/", "description": "Go to Dashboard" },
+    { "name": "Notes",     "url": "/#notes", "description": "Open Notes" }
+  ]
+}
